@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Ana Furlanes · Technical Writer &amp; AI Knowledge Curator</title>
+<meta name="claude:search" content="Personal portfolio website of Ana Furlanes, a technical writer and AI knowledge curator specializing in API documentation and docs-as-code. Sections cover expertise, samples (including an in-page API documentation guide), a blog, FAQ, recommendations and contact. Dark tech look with a light theme toggle and English, Spanish and Brazilian Portuguese versions. Similar to a developer or documentation engineer portfolio.">
+<meta name="description" content="Technical Writer &amp; AI Knowledge Curator · API documentation, docs-as-code and scalable knowledge systems.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7f9;--fg:#14171c;--mut:#566070;--card:#fff;--bd:#e1e5ea;--ac:#c4122f;--soft:#fbe6ea;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--fg:#e8eaed;--mut:#9aa3af;--card:#171a20;--bd:#262b33;--ac:#ff5a6e;--soft:#2a1317;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101216;--fg:#e8eaed;--mut:#9aa3af;--card:#171a20;--bd:#262b33;--ac:#ff5a6e;--soft:#2a1317;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--bd)}
+.bar{max-width:1040px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:700;text-decoration:none;margin-right:auto}
+.logo span{color:var(--ac)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--mut);font-size:14px}
+nav a:hover{color:var(--ac)}
+.ctl{display:flex;gap:6px;align-items:center}
+button{font:inherit;cursor:pointer;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:4px 10px;font-size:13px}
+button[aria-pressed="true"]{border-color:var(--ac);color:var(--ac)}
+main{max-width:1040px;margin:auto;padding:0 20px}
+section{padding:56px 0 8px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:12px 0 16px;letter-spacing:-.02em}
+h2{font-size:26px;margin:0 0 24px;letter-spacing:-.01em}
+h2::before{content:"## ";color:var(--ac);font-family:ui-monospace,Menlo,Consolas,monospace}
+.kick{color:var(--ac);font-size:14px}
+.lead{color:var(--mut);max-width:640px;font-size:18px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center;padding-top:48px}
+@media(max-width:780px){.hero{grid-template-columns:1fr}}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;border:1px solid var(--ac);text-decoration:none;font-weight:600}
+.btn.p{background:var(--ac);color:var(--bg)}
+.open{display:inline-flex;gap:8px;align-items:center;font-size:14px;color:var(--mut)}
+.open i{width:8px;height:8px;border-radius:50%;background:var(--ac);display:inline-block}
+pre{margin:0;background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;font-size:14px;line-height:1.7;overflow-x:auto}
+pre b{color:var(--ac);font-weight:400}pre em{color:var(--mut);font-style:normal}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px}
+.card h3{margin:0 0 8px;font-size:17px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card .n{color:var(--ac);font-size:13px}
+a.card{text-decoration:none;display:block}
+a.card:hover{border-color:var(--ac)}
+details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mut);margin:10px 0 0}
+blockquote{margin:0}
+blockquote p{margin:0 0 12px;font-size:15px}
+cite{display:block;font-style:normal;color:var(--mut);font-size:13px}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.card ol{color:var(--mut);padding-left:20px;margin:10px 0 0;font-size:15px}.card li{margin-bottom:8px}
+.card details{border:0;padding:0;margin:14px 0 0;background:none}
+.more{display:inline-block;margin-top:16px;color:var(--ac)}
+details ul{color:var(--mut);padding-left:20px;margin:10px 0 0}details li{margin-bottom:8px}
+[hidden]{display:none!important}
+.gv{max-width:1040px;margin:auto;padding:32px 20px}
+.back{color:var(--ac);text-decoration:none}
+.note{background:var(--card);border:1px solid var(--bd);border-left:3px solid var(--ac);border-radius:10px;padding:12px 16px;margin:16px 0}
+.acc details{background:none;border:0;border-bottom:1px solid var(--bd);border-radius:0;padding:4px;margin:0}
+.acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;font-size:18px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:6px}
+.acc details[open] summary::after{transform:rotate(-135deg)}
+.acc .body{padding:0 0 20px;max-width:780px}
+.acc .body p,.acc .body ul,.acc .body ol{color:var(--fg);margin:8px 0}
+.acc h3{font-size:17px;margin:24px 0 8px}
+.acc ul,.acc ol{padding-left:22px}.acc li{margin-bottom:8px}
+.acc a{color:var(--ac)}.acc code{font-size:13px;word-break:break-all;color:var(--ac)}
+footer{max-width:1040px;margin:56px auto 0;padding:24px 20px;border-top:1px solid var(--bd);color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo mono" href="#top">ana<span>.</span>furlanes</a>
+<nav>
+<a href="#expertise" data-i="n1"></a><a href="#samples" data-i="n2"></a><a href="#blog" data-i="n6"></a><a href="#faq" data-i="n3"></a><a href="#recs" data-i="n4"></a><a href="#contact" data-i="n5"></a>
+</nav>
+<div class="ctl">
+<button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button><button data-l="pt" aria-pressed="false">PT</button>
+<button id="th" aria-label="Theme">◐</button>
+</div></div></header>
+
+<main id="top">
+<div class="hero">
+<div>
+<div class="kick mono" data-i="role"></div>
+<h1 data-i="h1"></h1>
+<p class="lead" data-i="lead"></p>
+<div class="btns"><a class="btn p" href="#samples" data-i="b1"></a><a class="btn" href="#contact" data-i="b2"></a><a class="btn" href="https://sites.google.com/view/anafurlanes/resume" target="_blank" rel="noopener" data-i="b3"></a></div>
+<div class="open"><i></i><span data-i="open"></span></div>
+</div>
+<pre class="mono"><em># docs.yml</em>
+<b>role:</b> technical-writer
+<b>focus:</b> [api, docs-as-code, rag]
+<b>stack:</b> [openapi, postman, git, mdx]
+<b>ci:</b> [github-actions, gitlab, azure]
+<b>region:</b> BR (UTC-3)
+<b>remote:</b> true</pre>
+</div>
+
+<section id="expertise"><div class="kick mono" data-i="hh"></div><h2 data-i="s1"></h2>
+<div class="grid">
+<div class="card"><div class="n mono">01</div><h3 data-i="e1t"></h3><p data-i="e1d"></p></div>
+<div class="card"><div class="n mono">02</div><h3 data-i="e2t"></h3><p data-i="e2d"></p></div>
+<div class="card"><div class="n mono">03</div><h3 data-i="e3t"></h3><p data-i="e3d"></p></div>
+<div class="card"><div class="n mono">04</div><h3 data-i="e4t"></h3><p data-i="e4d"></p></div>
+</div></section>
+
+<section id="samples"><h2 data-i="s2"></h2>
+<div class="grid">
+<a class="card" href="#api-guide"><div class="n mono">api.md</div><h3 data-i="p1t"></h3><p data-i="sm"></p></a>
+<a class="card" id="cat" href="https://github.com/ana-furlanes/thecatAPIdoc/blob/master/The%20Cat%20API%20Doc/pt-br-the-cat-api-doc/pt-br-the-cat-api-doc.md" target="_blank" rel="noopener"><div class="n mono">github</div><h3 data-i="p2t"></h3><p data-i="sm"></p></a>
+</div></section>
+
+<section id="blog"><h2 data-i="s6"></h2>
+<div class="card"><div class="n mono">2026-12-08</div><h3 data-i="bt"></h3><p data-i="bs"></p>
+<details><summary data-i="rd"></summary><p data-i="bi"></p><ol><li data-i="bl1"></li><li data-i="bl2"></li><li data-i="bl3"></li><li data-i="bl4"></li><li data-i="bl5"></li></ol></details></div>
+<a class="more" href="https://medium.com/@ana.furlanes" target="_blank" rel="noopener" data-i="more"></a></section>
+
+<section id="faq"><h2 data-i="s3"></h2>
+<p class="lead" data-i="fi"></p>
+<details><summary data-i="q1"></summary><p data-i="a1"></p><ul><li data-i="d1"></li><li data-i="d2"></li><li data-i="d3"></li><li data-i="d4"></li><li data-i="d5"></li><li data-i="d6"></li></ul></details>
+<details><summary data-i="q2"></summary><p data-i="a2"></p><ul><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li><li data-i="k4"></li><li data-i="k5"></li><li data-i="k6"></li><li data-i="k7"></li></ul></details>
+<details><summary data-i="q3"></summary><p data-i="a3"></p><p data-i="a3b"></p><p data-i="a3c"></p></details>
+</section>
+
+<section id="recs"><h2 data-i="s4"></h2>
+<p class="lead" data-i="ri"></p>
+<div class="grid">
+<div class="card"><blockquote><p data-i="r1"></p><cite>Larissa Cânejo · Senior Technical Writer, Mega Sistemas</cite></blockquote></div>
+<div class="card"><blockquote><p data-i="r2"></p><cite>Hudson Cogo Moreira · Senior Technical Writer, Mega Sistemas</cite></blockquote></div>
+</div></section>
+
+<section id="contact"><h2 data-i="s5"></h2>
+<p class="lead" data-i="ct"></p>
+<div class="links">
+<a class="btn p" href="mailto:ana.furlanes@yahoo.com.br">Email</a>
+<a class="btn" href="https://br.linkedin.com/in/anafurlanes/en" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="https://github.com/ana-furlanes" target="_blank" rel="noopener">GitHub</a>
+<a class="btn" href="https://medium.com/@ana.furlanes" target="_blank" rel="noopener">Medium</a>
+<a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScRrVjHIXu6n6Jd4remGvcnPplDanP-vQG5kJtbjBuujjM8sg/viewform" target="_blank" rel="noopener" data-i="form"></a>
+</div></section>
+</main>
+<div class="gv" id="guide" hidden>
+<a class="back" href="#top" data-i="bk"></a>
+<div class="kick mono" style="margin-top:16px">api-guide.md</div>
+<h1 data-i="p1t"></h1>
+<p class="lead" data-i="gn"></p>
+<div class="acc" id="gacc-en">
+<details><summary>What is API?</summary><div class="body">
+<h3>Application Programming Interface (API)</h3>
+<p>The word Application refers to any software with a distinct function. The interface can be thought of as a service contract between two applications.</p>
+<h3>Understanding at once what API is</h3>
+<p>An analogy to help understand what API is and how it works is to think about the following situation: imagine that you are in a restaurant and make a request to the waiter (request), who passes it to the kitchen (API). The order is prepared according to the request (application) and, when ready, the waiter returns with your dish (response).</p>
+<h3>What types of actions can the API do?</h3>
+<p>Do you know when you enter a store’s website and have a Google map showing the location of that place? This map only appears there because there is an API that connects the site (application) to the Google Maps service, allowing the map to automatically appear on the site. Incidentally, every time we go to a website and use the “log in with email” option, we are also using an API.</p>
+<h3>APIs in the market</h3>
+<ul><li><b>Public APIs:</b> available to anyone who wants to use them, as in the case of Google Maps.</li><li><b>Private APIs:</b> restricted access, usually granted by releasing access credentials.</li><li><b>Partner APIs:</b> marketed for external use.</li></ul>
+<h3>Types and architectures of APIs</h3>
+<p>API types are defined by their architecture. The architecture of an API is the way it is built and how it communicates between systems. These are the most popular API architectures today, but there are others:</p>
+<ul><li>REST (Representational State Transfer)</li><li>SOAP (Simple Object Access Protocol)</li><li>GraphQL</li><li>gRPC (Google Remote Procedure Call)</li></ul>
+<p>Each architecture has its own advantages and disadvantages and is used in different scenarios, depending on the business needs and the project.</p>
+<div class="note">⚠️ In this tutorial we will only talk about the documentation of APIs that follow the REST architecture, because of their popularity and application nowadays.</div>
+<h3>API REST</h3>
+<p>There are several ways a client can send a request to a server using APIs. For REST APIs, the request is made using the HTTP protocol, and each one is called a request.</p>
+<p>The HTTP protocol is a way to represent client interaction with the server. It tells how the request needs to be made, so that the server understands:</p>
+<ul><li>What was requested</li><li>What features the API is requesting</li><li>The operation type of the request, such as adding or deleting a resource</li></ul>
+<p>The type of operation of the request is called the method. Methods are represented by verbs, because they perform some action on the resource that is on the server.</p>
+<p><b>Most common methods of the HTTP protocol</b></p>
+<ul><li><b>GET:</b> fetches information from the server, returning data as the response.</li><li><b>POST:</b> sends information to the server. It usually causes some change of state in the resource that is on the server.</li><li><b>DELETE:</b> deletes information from the server.</li></ul>
+<p>In addition to the above methods, there are also others: HEAD, PUT, CONNECT, OPTIONS, TRACE and PATCH. After processing the request, the API returns a response (also using the HTTP protocol) that contains the information resulting from the request.</p>
+<h3>Authentication in REST API</h3>
+<p>Some REST APIs, especially private APIs, require some form of authentication before receiving a request. Authentication ensures the security of communications between the application and the API.</p>
+<p>One of the most common means of authentication is the <b>API Key</b>, an alphanumeric code that indicates that the person making the request has access to API resources. There are several other means of authentication, which are analyzed by the engineering team and defined at the time of implementation. Each type has a different level of security and purpose.</p>
+<div class="note">⚠️ If someone tries to make a request to an API without sending the required authentication information, the server declines the request and responds with an error code. So whatever authentication method you choose, it needs to be specified in the API documentation. Otherwise, the person developing an integration using this API has no way of knowing what information they need to send to authenticate.</div>
+<h3>Composition of a Request</h3>
+<p>Every request consists of elements that together form the request that will be made to the API. These elements may vary for each API, but their specifications need to be followed for the API to process the request successfully, otherwise it may return an error instead of the expected response.</p>
+<ul><li><b>API URL:</b> the web address where the API is hosted, that is, the URL to which the HTTP protocol should direct the request.</li><li><b>Path:</b> the path where the resource is in the URL specified above.</li><li><b>Endpoint:</b> the name of the resource that will be accessed by the request.</li><li><b>Header:</b> a block of additional information about the request, such as API authentication and the type of content being sent.</li><li><b>Body:</b> the main block of information, sent together with the Header. It contains the content being sent in the request, such as the parameters to perform a query in the API, or a file to be stored.</li><li><b>Response:</b> the return that the API gives based on the parameters indicated in the Header and Body.</li></ul>
+<div class="note">⭐ The best way to communicate how the API works and what data it expects in a request is through the API Documentation.</div>
+<h3>API Documentation</h3>
+<p>The parts that make up a request are defined by the developer of the API. For the request to work, it must comply with all API specifications established during its development, otherwise it will return an error instead of the expected response.</p>
+<p>Different APIs have different specifications of how they expect to receive requests. These specifications have different levels of complexity, and the more complex they are, the greater the need for complete and clear documentation. Documentation is very important for developers to know how to use the API effectively and securely. Without it, developers have no way of knowing what the API is capable of or how to use it.</p>
+<p>Although API documentation has a pattern of the information it needs to have, there is no single way to present it. There are guidelines that make documentation more useful and familiar to developers, but you can organize it in different ways. Some of the more traditional ways to document APIs are presented throughout this tutorial, but you can use creativity to create and adapt other forms.</p>
+<h3>OpenAPI Specification</h3>
+<p>It’s a language used to describe and document APIs in a standardized way. Documentation in OAS format contains information about all API components, such as endpoints, parameters, methods, and responses. This information is stored in a structured file, following the standards and norms of the specification, typically in .JSON or .YML format.</p>
+<p>The advantage of the OAS specification is that it can be read by machines, which allows you to automate documentation generation. Because it follows a pattern, the file can be interpreted by various tools and systems, facilitating integration with the development process.</p>
+<p>The OAS specification is primarily used to build reference documentation for APIs, but it can also support conceptual documentation.</p>
+<div class="note">📕 The difference between reference and conceptual documentation is explained in the topic Good practice.</div>
+</div></details>
+<details><summary>SwaggerHub</summary><div class="body">
+<p>In this part of the tutorial you will get to know the SwaggerHub tool and learn how to use it to generate documentation automatically from a file in the OpenAPI specification (OAS).</p>
+<h3>About SwaggerHub</h3>
+<p>SwaggerHub is a tool for documenting REST APIs from files that follow the OpenAPI specification. It is very popular in software development due to the ease and simplicity of generating documentation.</p>
+<div class="note">💡 You can check the result that can be obtained with SwaggerHub on the <a href="https://petstore.swagger.io/" target="_blank" rel="noopener">demo page of the tool</a>.</div>
+<p>The Swagger project was known for the automation of API documentation. Even before the OAS specification was named, it was known only as Swagger. Hence, to this day you will still hear people calling the OpenAPI specification file “Swagger”, although this is not the current name. The OAS specification had different versions, and Swagger was version 2.0. After it became an open format, the specification was modified and gave rise to version 3.0, which was renamed OpenAPI, and newer releases (3.1 and later) keep that name.</p>
+<p>SwaggerHub is just one of many tools that interpret files that follow the OpenAPI specification. It was chosen for this tutorial for its popularity, but there are several options on the market.</p>
+<h3>Generating documentation using SwaggerHub</h3>
+<p><b>Before starting:</b> create a free account on the tool’s website: <a href="https://swagger.io/" target="_blank" rel="noopener">swagger.io</a>.</p>
+<p><b>Importing the OpenAPI specification file into SwaggerHub</b></p>
+<ol>
+<li>Access the <a href="https://app.swaggerhub.com/" target="_blank" rel="noopener">SwaggerHub app</a> and log in with your account.</li>
+<li>From the side menu, click Create New and then Import and Document API.<br>⚠️ With this option, you import the API specification file directly from a URL where it is hosted. SwaggerHub also allows you to import local files or create a file directly on the platform.</li>
+<li>Put the following URL in the Path or URL field: <code>https://www.twlivre.org/tutoriais/api-docs/twlivre-sunrise-sunset-api.yml</code><br>⚠️ This path leads to a Solar Time Query API specification file (the same API we used in the Postman tutorial).</li>
+<li>Select your name in Owner and keep the Visibility field as Public.<br>⚠️ You can only keep public documentation on the free version of SwaggerHub, but you can create a paid or organization account to access the private documentation feature.</li>
+<li>Click Upload file. At this point, SwaggerHub will validate the structure of the specification file.</li>
+<li>After validation, enter a name for the API and click Import Definition to complete the import. SwaggerHub will present a screen divided into two panels: one with the source code of the file you just imported and another with the visualization of the documentation, already interpreted by SwaggerHub.</li>
+<li>Click the View Documentation button to open the generated documentation based on the file you imported.</li>
+</ol>
+<h3>Final thoughts</h3>
+<p>As mentioned earlier, SwaggerHub is just one of several tools that interpret OpenAPI specification files. Each tool has different limitations and features, with different levels of customization, and some even allow you to create entire portals for developers, mixing conceptual documentation with reference documentation.</p>
+</div></details>
+<details><summary>Testing APIs with Postman</summary><div class="body">
+<p>Testing an API means making requests to the application and consuming the responses from those requests. API testing has several purposes.</p>
+<p><b>For the API development team, including developers and testing professionals:</b></p>
+<ul><li>Test whether the API is working properly.</li><li>Identify possible improvements in the API architecture.</li></ul>
+<p><b>For the client side, which develops the application that consumes the API data:</b></p>
+<ul><li>Verify that the requests were built correctly.</li><li>Verify that the responses contain the expected data and how they are structured.</li></ul>
+<p>There are several ways to test an API. One is by using platforms called API clients. For this tutorial we will use Postman, one of the most popular API clients.</p>
+<h3>Accessing Postman</h3>
+<p>Postman is available via local installation and web version. We will use the web version in this tutorial, but you can do the same operations using the local installation.</p>
+<ul><li><b>Local installation:</b> go to the Postman website, download the app and install it on your system.</li><li><b>Web version:</b> use Postman in your browser. It requires a Postman account. Creating an account is free and offers some additional facilities, such as syncing your frequently used API settings and preferences across devices.</li></ul>
+<h3>Making requests for an API without parameters</h3>
+<p>For the first practical test, we will use an API that returns quotes from Ron Swanson, one of the characters in the TV series “Parks and Recreation”. The Ron Swanson Quote API is free and available for anyone to submit requests.</p>
+<p>This is a simple API because it does not require any special information for the request. You do not need to do any type of authentication or send data in the Header or Body. You just make a request to the API URL and it returns the requested data, in this case, a quote from Ron Swanson.</p>
+<p><b>Steps to make the request:</b></p>
+<ol>
+<li>Access Postman on the web or in your local installation.</li>
+<li>In the left side menu, go to the Collections section and click the + icon to add a new collection. Postman collections are a way to organize the definitions of APIs. It is common for Tech Writers to deal with different APIs on a daily basis, and collections allow you to group the request configurations of these APIs, facilitating testing and operation with each one.</li>
+<li>Rename the collection to “Ron Quotes” to make it easier to identify. Then click Add a request to include a new request in that collection.</li>
+<li>Rename the request to “Fetch a random quote”. Note that the name describes exactly what the request does: it randomly searches for a character quote in a database with an extensive list of quotes. It is a good practice that request names use verbs to indicate an action.</li>
+<li>Keep the GET method filled. You could choose any other method, but this API accepts only GET, as it only allows you to fetch a resource from the API.</li>
+<li>Fill in the URL of the request right next to the method: <code>https://ron-swanson-quotes.herokuapp.com/v2/quotes</code></li>
+<li>Click Send and you’re done! In the lower area you can check the response, where a random quote from Ron appears. Click Send again and notice that you receive a new random quote each time.</li>
+</ol>
+<div class="note">⚠️ Some APIs can set a request limit. Each request consumes API resources, so it is normal that some companies only allow a maximum number of requests and, after reaching the limit, start charging for each request made. But don’t worry! This isn’t the case with the Ron Swanson quote API.</div>
+<h3>Making requests for an API with parameters</h3>
+<p>For the second practical test, we will use the Sunset and Sunrise Times API, which brings the times of sunrise and sunset in a particular location. It is a free API owned by the Sunrise-Sunset.org website and available for anyone to submit requests.</p>
+<p>This API requires you to enter some parameters in the request, so that the service knows the place for which you want to consult the solar schedules. The query is made based on the latitude and longitude informed in the request. These parameters are required, but the API accepts some additional optional parameters.</p>
+<p><b>Steps to make the request:</b></p>
+<ol>
+<li>Access Postman on the web or in your local installation.</li>
+<li>From the side menu, go to the Collections section and click the icon to add a new collection.</li>
+<li>Rename the collection to “Solar Time”. Then click Add a request to include a new request in that collection.</li>
+<li>Rename the request to “Fetch solar time from a location”.</li>
+<li>Keep the GET method populated. This API accepts only GET, as it only allows you to fetch a resource.</li>
+<li>Fill in the request URL next to the method: <code>https://api.sunrise-sunset.org/json</code></li>
+<li>Click the Params tab and fill in the Key, Value, and Description columns:<br>Parameter 1: Key = <code>lat</code>, Value = <code>36.7201600</code>, Description = Latitude.<br>Parameter 2: Key = <code>lng</code>, Value = <code>4.4203400</code>, Description = Longitude.</li>
+<li>Click Send and you’re done! In the lower area you can check the response, where the solar time information for the coordinates reported in the parameters appears.</li>
+</ol>
+<p>The test above does not specify when the solar times are returned. The API’s default behavior is to consider the current date if you do not enter a date. Let’s do a new test with a date as a parameter:</p>
+<ol>
+<li>Access the “Fetch solar time from a location” request you created in the previous steps.</li>
+<li>Below the longitude parameter, add a new parameter: Key = <code>date</code>, Value = <code>tomorrow</code>, Description = Date.</li>
+<li>Click Send. In the lower area you can check the response with the solar time information for the reported coordinates and date.</li>
+</ol>
+<p>Try making new queries by changing the coordinates and date. You can consult solar schedules from anywhere and for any date you want.</p>
+<div class="note">💡 For all the parameter options you can use, see the official Sunset and Sunrise Times API documentation. Notice how even a simple API like this needs documentation!</div>
+</div></details>
+<details><summary>Tools to document APIs</summary><div class="body">
+<p>This topic lists some known tools that are used to document APIs. Keep in mind that this list is neither definitive nor delimiting.</p>
+<h3>Document APIs using a framework</h3>
+<p>API documentation frameworks make it easy to generate content by working with files that follow the OpenAPI Specification (OAS) standard. When people are developing an API, you can generate the OAS file from the source code, containing all the reference documentation for that API. Then, the frameworks allow you to import the specification file and generate an output with the documentation formatted and organized. There are free and paid frameworks, and many of them allow you to customize the appearance of the generated documentation.</p>
+<p>These are some known frameworks for generating API documentation:</p>
+<ul><li><a href="https://www.gatsbyjs.com/" target="_blank" rel="noopener">Gatsby</a></li><li><a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a></li><li><a href="https://www.postman.com/" target="_blank" rel="noopener">Postman</a></li><li><a href="https://redocly.com/" target="_blank" rel="noopener">Redocly</a></li><li><a href="https://stoplight.io/" target="_blank" rel="noopener">Stoplight</a></li><li><a href="https://swagger.io/" target="_blank" rel="noopener">SwaggerHub</a></li><li><a href="https://docusaurus.io/" target="_blank" rel="noopener">Docusaurus</a></li><li><a href="https://mintlify.com/" target="_blank" rel="noopener">Mintlify</a></li><li><a href="https://readme.com/" target="_blank" rel="noopener">ReadMe</a></li></ul>
+<h3>Document APIs in Markdown</h3>
+<p>Markdown is a widely used language to create documentation of APIs and software in general, because it is flexible and widely compatible with the docs-as-code methodology. Some of the advantages are:</p>
+<ul><li>The popularity of the language in software development.</li><li>Easy to integrate documentation written in Markdown with content in other formats, such as HTML pages.</li><li>Flexibility to edit content without the “ties and rules” of a framework.</li></ul>
+<div class="note">⭐ Documenting APIs in Markdown makes it easy to create conceptual content about the API. On the other hand, if the reference documentation is written manually in Markdown, it can be hard to update, automate, and share. Markdown may be a good alternative for conceptual documentation, but it may not be very agile for reference documentation. The larger the API is and the more parameters it has, the more laborious it will be to create the reference documentation manually.</div>
+<p>Therefore, a good practice is to integrate Markdown with the contents of the OAS specification file. Documentation needs to evolve with the product and needs constant maintenance. Frameworks and tools for documentation have features that facilitate the maintenance and publication of content.</p>
+<h3>Tools for editing in Markdown</h3>
+<p>Markdown can be written in any conventional text editor, but there are tools that let you see the final result while writing:</p>
+<ul><li><a href="https://dillinger.io/" target="_blank" rel="noopener">Markdown Online Editor (Dillinger.io)</a></li><li><a href="https://www.techscriptor.com/" target="_blank" rel="noopener">Techscriptor</a></li><li><a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Visual Studio Code</a> (when used in conjunction with extensions)</li></ul>
+</div></details>
+<details><summary>Good practice</summary><div class="body">
+<p>📄 It’s time to understand what really goes into good API documentation.</p>
+<h3>Main types of API documentation</h3>
+<ul><li><b>Conceptual / Overview:</b> product overview or overview page. Introduction to the subject that clarifies how it works.</li><li><b>Guides and use case studies:</b> a Quick Start Guide page with steps to use the API.</li><li><b>API Reference:</b> an API dictionary for developers to know exactly what to do with it, containing its calls, parameters, etc.</li><li><b>OpenAPI:</b> a standard specification used to describe REST APIs, which allows both people and machines to discover the capabilities of an API.</li></ul>
+<h3>Key sections in API documentation</h3>
+<p>The items below can form a baseline and should be drawn up with a focus on the segment and the consumer:</p>
+<ul>
+<li><b>Detailed description and benefit of the API.</b></li>
+<li><b>Authentication and authorization:</b> information about the authentication schemes needed to start consuming the API. Most APIs have them, and consumers need to authenticate before gaining access. Make sure this section is properly documented and helps users authenticate successfully.</li>
+<li><b>Base URL.</b></li>
+<li><b>Path / Endpoints:</b> follow a pattern for endpoint names (for example, always a verb, always in English or Portuguese).</li>
+<li><b>Header:</b> which fields are mandatory. Presenting required fields in table format makes them easier to read.</li>
+<li><b>Request and response examples:</b> document all calls the API can provide, including context on parameters and responses. Responses are the guides for consumers, indicating whether they are on the right track or providing guidance with error messages to help them succeed. API users should know exactly what to expect from a successful call. Describe the full sample response body in all supported formats, thinking not only of the format (XML or JSON) but also of HTTP headers, error codes, and messages. Provide examples for each object the API returns, as well as examples of parameters users can add to a successful call.</li>
+<li><b>Error messages:</b> they inform consumers when they are integrating incorrectly. Explain your error patterns and provide solutions on how to overcome them.</li>
+<li><b>Practical test (“Try it out”):</b> provide a Try it out button so the consumer can test the API in real time in the OpenAPI documentation.</li>
+<li><b>Versioning.</b></li>
+<li><b>Change log:</b> details updates and versions of your APIs and how they can affect customers. This helps them know the stability of the API and check whether any changes are needed for an effective call.</li>
+</ul>
+<h3>Why API documentation is so important</h3>
+<p>API documentation can be considered a smaller part of API development. While much of the API lifecycle is dedicated to design, development, testing and management, only about 6% of all work is dedicated to documentation. Still, documentation is not a minor job. It is directly related to the consumption of an API and the speed of adoption by those who want to consume it. Therefore, developers believe that the time dedicated to building and maintaining it should be greater.</p>
+<p>Postman’s annual State of the API report keeps pointing at the same gap. In the 2023 edition, lack of documentation was the biggest obstacle to consuming APIs, cited by 52% of respondents, followed by difficulty discovering APIs (32%) and lack of time. In 2024, 58% of developers said they rely on internal documentation, but 39% said inconsistent docs were the biggest roadblock to collaboration.</p>
+<p>Documentation is also no longer read only by people: AI assistants and agents now consume API docs too, which makes accurate, well-structured and machine-readable documentation (such as an up-to-date OpenAPI file) even more valuable. Good API documentation is a discipline that is lacking and should be encouraged. But why is documenting challenging?</p>
+<h3>Documentation challenges</h3>
+<p>Like other products, APIs change fast. On average, development teams make monthly releases related to APIs. Maintaining and updating documents for the development team and users can be difficult, especially without a proper tool for it.</p>
+<h3>How to improve API documentation</h3>
+<p>Good API documentation is accurate, educational, and encourages use. It is relevant and useful both for those totally unfamiliar with your APIs and for those who already use them. Here are 8 points:</p>
+<ol>
+<li><b>Have Technical Writers.</b> Whether you’re developing an internal documentation framework or using an open source provider or framework, you need someone in charge of the documentation. Ensure Technical Writers support the development team. Nothing is worse than a text that confuses more than it clarifies, with grammatical errors and without a friendly information architecture.</li>
+<li><b>Offer a starting point.</b> Have a “Start here” section with basic general information about structure and other directions (such as authentication) for those who will dive into your documentation.</li>
+<li><b>Have an understandable structure.</b> Create a logical documentation structure that users understand at first glance, without much assistance. It keeps the documentation cohesive and uniform and facilitates consistency as the documentation expands with new features. This work begins already in development, which should consider how the code will look when documented. Many documentation problems come from problems with API design and writing.</li>
+<li><b>Include good, common examples.</b> Good documentation is more than a reference. It is full of real examples and use cases. Developers who access your documentation already have a goal in mind, so make it easy for them: map key objectives and explore them in examples. Show scenarios of what you can do with the API, and examples of requests and responses so users understand the endpoint and diagnose problems faster.</li>
+<li><b>Bring tutorials, FAQs and case studies.</b> Documentation is a learning platform about your API. Provide material for developers to see everything they can do with it. Anything that facilitates learning is valuable, from initial knowledge and onboarding to inspiration for new uses.</li>
+<li><b>Ask for feedback from users.</b> It’s important to track metrics for APIs, such as number of tickets and volume of data transferred, but to know if documentation is effective, nothing beats listening to users. Good API documentation has open communication channels for constant feedback. This can be as simple as the question “Was this information useful?” on the page, or a greater effort such as surveys. With the first, you will know if something is missing; with the second, you can know what is missing.</li>
+<li><b>Standardize the design of APIs.</b> The OpenAPI Specification is the standard REST API description format, used by many professionals. It is designed to be easy to read and understand, both by humans and by machines.</li>
+<li><b>Keep the updates.</b> What message does outdated documentation pass on to users? It is one of the problems that most leads developers not to use APIs. We know it’s not easy to keep documentation up to date: justifications abound, such as lack of time, speed of delivery and lack of tools. Documentation has to be part of the process, including new information and the review of what has already been published. The Technical Writer doesn’t have to wait for the development team to finish the work to start documenting, and it might be time to rely on tools that speed up the work.</li>
+</ol>
+<p>API documentation is the point that connects development with API users. Do not underestimate the time for creating and reviewing this material.</p>
+</div></details>
+<details><summary>Developer Experience</summary><div class="body">
+<h3>What is Developer Experience?</h3>
+<p>It is a set of strategies adopted during the creation of a product or technical solution.</p>
+<h3>What is it for?</h3>
+<ul><li>Ensure the best experience for the developer.</li><li>Facilitate adoption of API usage and improve code quality.</li><li>Decrease the developer learning curve.</li></ul>
+<h3>Journey of the API</h3>
+<ol>
+<li><b>Why should I use it?</b> Benefits and features that the API brings.</li>
+<li><b>How do I register?</b> Authentication and authorization (e.g., an API Key to inform in the Header, an Access Token, etc.).</li>
+<li><b>Where do I start?</b> Quick Starts and first steps of the API (user guide docs and Overview page).</li>
+<li><b>How can I test?</b> Test areas, such as “Try it out”.</li>
+</ol>
+</div></details>
+<details><summary>Role of Technical Writer in API documentation</summary><div class="body">
+<h3>Technical Writer in the API documentation process</h3>
+<p>For this, there are some steps to be followed, such as:</p>
+<ul>
+<li><b>Design the scope of work:</b> align the work routine of the development team and define the moment the TW enters to document. Example: the TW is in charge of receiving the OpenAPI files from the developers to upload the documentation.</li>
+<li><b>Define the documentation tool:</b> the choice depends on the budget of the area, the necessary resources the platform has, and whether the tool will be focused only on API Reference or should also include features for written documentation, such as guides.</li>
+<li><b>TW participation in the ceremonies:</b> plannings, dailies, etc.</li>
+<li><b>Develop a Style Guide:</b> it is very important, because besides standardizing, it allows people to do their work in the best possible way, keeping the customer as the focus, since it will be easier for them to understand the content.</li>
+</ul>
+</div></details>
+</div><div class="acc" id="gacc-es" hidden>
+<details><summary>¿Qué es una API?</summary><div class="body">
+<h3>Interfaz de Programación de Aplicaciones (API)</h3>
+<p>La palabra aplicación se refiere a cualquier software con una función distinta. La interfaz puede pensarse como un contrato de servicio entre dos aplicaciones.</p>
+<h3>Entendiendo de una vez qué es una API</h3>
+<p>Una analogía para entender qué es una API y cómo funciona es pensar en la siguiente situación: imagina que estás en un restaurante y le haces un pedido al mesero (solicitud o request), quien lo pasa a la cocina (API). El pedido se prepara según lo solicitado (aplicación) y, cuando está listo, el mesero regresa con tu plato (respuesta o response).</p>
+<h3>¿Qué tipos de acciones puede hacer la API?</h3>
+<p>¿Sabes cuando entras al sitio web de una tienda y aparece un mapa de Google con la ubicación del lugar? Ese mapa solo aparece ahí porque existe una API que conecta el sitio (aplicación) con el servicio de Google Maps, lo que permite que el mapa aparezca automáticamente en el sitio. Por cierto, cada vez que entramos a un sitio web y usamos la opción “iniciar sesión con correo electrónico”, también estamos usando una API.</p>
+<h3>APIs en el mercado</h3>
+<ul><li><b>APIs públicas:</b> están disponibles para cualquier persona que quiera usarlas, como en el caso de Google Maps.</li><li><b>APIs privadas:</b> tienen acceso restringido y normalmente se usan mediante credenciales de acceso.</li><li><b>APIs de socios (partner):</b> se comercializan para uso externo.</li></ul>
+<h3>Tipos y arquitecturas de APIs</h3>
+<p>Los tipos de API se definen por su arquitectura. La arquitectura de una API es la forma en que está construida y cómo se comunica entre sistemas. Estas son las arquitecturas de API más populares hoy, aunque existen otras:</p>
+<ul><li>REST (Representational State Transfer)</li><li>SOAP (Simple Object Access Protocol)</li><li>GraphQL</li><li>gRPC (Google Remote Procedure Call)</li></ul>
+<p>Cada arquitectura tiene sus propias ventajas y desventajas y se usa en distintos escenarios, según las necesidades del negocio y del proyecto.</p>
+<div class="note">⚠️ En este tutorial solo hablaremos de la documentación de APIs que siguen la arquitectura REST, por su popularidad y aplicación en la actualidad.</div>
+<h3>API REST</h3>
+<p>Hay varias formas en que un cliente puede enviar una solicitud a un servidor usando APIs. En las APIs REST, la solicitud se hace mediante el protocolo HTTP, y cada una se llama request.</p>
+<p>El protocolo HTTP es una forma de representar la interacción del cliente con el servidor. Indica cómo debe hacerse la solicitud para que el servidor entienda:</p>
+<ul><li>Qué se solicitó</li><li>Qué recursos de la API se están solicitando</li><li>El tipo de operación de la solicitud, como agregar o eliminar un recurso</li></ul>
+<p>El tipo de operación de la solicitud se llama método. Los métodos se representan con verbos, porque realizan alguna acción sobre el recurso que está en el servidor.</p>
+<p><b>Métodos más comunes del protocolo HTTP</b></p>
+<ul><li><b>GET:</b> obtiene información del servidor y devuelve los datos como respuesta.</li><li><b>POST:</b> envía información al servidor. Normalmente provoca algún cambio de estado en el recurso que está en el servidor.</li><li><b>DELETE:</b> elimina información del servidor.</li></ul>
+<p>Además de los métodos anteriores, existen otros: HEAD, PUT, CONNECT, OPTIONS, TRACE y PATCH. Después de procesar la solicitud, la API devuelve una respuesta (también mediante el protocolo HTTP) que contiene la información resultante de la solicitud.</p>
+<h3>Autenticación en una API REST</h3>
+<p>Algunas APIs REST, especialmente las privadas, exigen alguna forma de autenticación antes de recibir una solicitud. La autenticación garantiza la seguridad de la comunicación entre la aplicación y la API.</p>
+<p>Uno de los medios de autenticación más comunes es la <b>API Key</b>, un código alfanumérico que indica que quien hace la solicitud tiene acceso a los recursos de la API. Existen otros medios de autenticación, que el equipo de ingeniería analiza y define en el momento de la implementación. Cada tipo tiene un nivel de seguridad y una finalidad distintos.</p>
+<div class="note">⚠️ Si alguien intenta hacer una solicitud a una API sin enviar la información de autenticación requerida, el servidor rechaza la solicitud y responde con un código de error. Por eso, sea cual sea el método de autenticación elegido, debe estar especificado en la documentación de la API. De lo contrario, la persona que desarrolla una integración con esta API no tiene cómo saber qué información debe enviar para autenticarse.</div>
+<h3>Composición de una solicitud</h3>
+<p>Toda solicitud se compone de elementos que juntos forman la solicitud que se hará a la API. Estos elementos pueden variar en cada API, pero hay que seguir sus especificaciones para que la API procese la solicitud con éxito; de lo contrario, puede devolver un error en lugar de la respuesta esperada.</p>
+<ul><li><b>URL de la API:</b> la dirección web donde está alojada la API, es decir, la URL a la que el protocolo HTTP debe dirigir la solicitud.</li><li><b>Path (ruta):</b> la ruta donde se encuentra el recurso dentro de la URL indicada arriba.</li><li><b>Endpoint:</b> el nombre del recurso al que accederá la solicitud.</li><li><b>Header (encabezado):</b> un bloque de información adicional sobre la solicitud, como la autenticación de la API y el tipo de contenido que se envía.</li><li><b>Body (cuerpo):</b> el bloque principal de información, enviado junto con el Header. Contiene el contenido que se envía en la solicitud, como los parámetros para hacer una consulta en la API o un archivo que se va a almacenar.</li><li><b>Response (respuesta):</b> lo que devuelve la API según los parámetros indicados en el Header y el Body.</li></ul>
+<div class="note">⭐ La mejor forma de comunicar cómo funciona la API y qué datos espera en una solicitud es a través de la documentación de la API.</div>
+<h3>Documentación de la API</h3>
+<p>Las partes que componen una solicitud las define quien desarrolla la API. Para que la solicitud funcione, debe cumplir todas las especificaciones establecidas durante su desarrollo; de lo contrario, devolverá un error en lugar de la respuesta esperada.</p>
+<p>Distintas APIs tienen distintas especificaciones sobre cómo esperan recibir las solicitudes. Estas especificaciones tienen distintos niveles de complejidad y, cuanto más complejas son, mayor es la necesidad de una documentación completa y clara. La documentación es muy importante para que los desarrolladores sepan cómo usar la API de forma eficaz y segura. Sin ella, no tienen cómo saber de qué es capaz la API ni cómo usarla.</p>
+<p>Aunque la documentación de una API sigue un patrón de la información que debe tener, no existe una única forma de presentarla. Hay pautas que hacen la documentación más útil y familiar para los desarrolladores, pero se puede organizar de distintas maneras. A lo largo de este tutorial se presentan algunas de las formas más tradicionales de documentar APIs, pero puedes usar la creatividad para crear y adaptar otras.</p>
+<h3>Especificación OpenAPI</h3>
+<p>Es un lenguaje usado para describir y documentar APIs de forma estandarizada. La documentación en formato OAS contiene información sobre todos los componentes de la API, como endpoints, parámetros, métodos y respuestas. Esta información se guarda en un archivo estructurado, que sigue los estándares y normas de la especificación, normalmente en formato .JSON o .YML.</p>
+<p>La ventaja de la especificación OAS es que puede ser leída por máquinas, lo que permite automatizar la generación de documentación. Como sigue un patrón, el archivo puede ser interpretado por diversas herramientas y sistemas, lo que facilita su integración con el proceso de desarrollo.</p>
+<p>La especificación OAS se usa principalmente para construir la documentación de referencia de las APIs, pero también puede apoyar la documentación conceptual.</p>
+<div class="note">📕 La diferencia entre documentación de referencia y conceptual se explica en el tema Buenas prácticas.</div>
+</div></details>
+<details><summary>SwaggerHub</summary><div class="body">
+<p>En esta parte del tutorial conocerás la herramienta SwaggerHub y aprenderás a usarla para generar documentación automáticamente a partir de un archivo con la especificación OpenAPI (OAS).</p>
+<h3>Acerca de SwaggerHub</h3>
+<p>SwaggerHub es una herramienta para documentar APIs REST a partir de archivos que siguen la especificación OpenAPI. Es muy popular en el desarrollo de software por la facilidad y simplicidad para generar documentación.</p>
+<div class="note">💡 Puedes ver el resultado que se obtiene con SwaggerHub en la <a href="https://petstore.swagger.io/" target="_blank" rel="noopener">página de demostración de la herramienta</a>.</div>
+<p>El proyecto Swagger se hizo conocido por la automatización de la documentación de APIs. Incluso antes de que la especificación OAS tuviera ese nombre, se la conocía solo como Swagger. Por eso, hasta hoy todavía se oye a personas llamar “Swagger” al archivo de la especificación OpenAPI, aunque ese ya no es su nombre actual. La especificación OAS tuvo distintas versiones, y Swagger era la versión 2.0. Después de convertirse en un formato abierto, la especificación fue modificada y dio origen a la versión 3.0, que pasó a llamarse OpenAPI, y las versiones más nuevas (3.1 y posteriores) mantienen ese nombre.</p>
+<p>SwaggerHub es solo una de las muchas herramientas que interpretan archivos que siguen la especificación OpenAPI. Se eligió para este tutorial por su popularidad, pero hay varias opciones en el mercado.</p>
+<h3>Generando documentación con SwaggerHub</h3>
+<p><b>Antes de empezar:</b> crea una cuenta gratuita en el sitio de la herramienta: <a href="https://swagger.io/" target="_blank" rel="noopener">swagger.io</a>.</p>
+<p><b>Importando el archivo de especificación OpenAPI a SwaggerHub</b></p>
+<ol>
+<li>Accede a la <a href="https://app.swaggerhub.com/" target="_blank" rel="noopener">aplicación SwaggerHub</a> e inicia sesión con tu cuenta.</li>
+<li>En el menú lateral, haz clic en Create New y luego en Import and Document API.<br>⚠️ Con esta opción importas el archivo de especificación de la API directamente desde una URL donde esté alojado. SwaggerHub también permite importar archivos locales o crear un archivo directamente en la plataforma.</li>
+<li>Escribe la siguiente URL en el campo Path or URL: <code>https://www.twlivre.org/tutoriais/api-docs/twlivre-sunrise-sunset-api.yml</code><br>⚠️ Esta ruta lleva al archivo de especificación de una API de consulta de horarios solares (la misma API que usamos en el tutorial de Postman).</li>
+<li>Selecciona tu nombre en Owner y deja el campo Visibility como Public.<br>⚠️ En la versión gratuita de SwaggerHub solo puedes mantener documentación pública, pero puedes crear una cuenta de pago u organizacional para acceder a la función de documentación privada.</li>
+<li>Haz clic en Upload file. En este momento, SwaggerHub validará la estructura del archivo de especificación.</li>
+<li>Después de la validación, escribe un nombre para la API y haz clic en Import Definition para completar la importación. SwaggerHub mostrará una pantalla dividida en dos paneles: uno con el código fuente del archivo que acabas de importar y otro con la visualización de la documentación, ya interpretada por SwaggerHub.</li>
+<li>Haz clic en el botón View Documentation para abrir la documentación generada a partir del archivo importado.</li>
+</ol>
+<h3>Consideraciones finales</h3>
+<p>Como se mencionó antes, SwaggerHub es solo una de las varias herramientas que interpretan archivos de especificación OpenAPI. Cada herramienta tiene limitaciones y funciones distintas, con diferentes niveles de personalización, y algunas incluso permiten crear portales completos para desarrolladores, combinando documentación conceptual con documentación de referencia.</p>
+</div></details>
+<details><summary>Pruebas de APIs con Postman</summary><div class="body">
+<p>Probar una API significa hacer solicitudes a la aplicación y consumir las respuestas de esas solicitudes. Las pruebas de API tienen varios objetivos.</p>
+<p><b>Para el equipo de desarrollo de la API, incluidos desarrolladores y profesionales de pruebas:</b></p>
+<ul><li>Verificar que la API funciona correctamente.</li><li>Identificar posibles mejoras en la arquitectura de la API.</li></ul>
+<p><b>Para el lado del cliente, que desarrolla la aplicación que consume los datos de la API:</b></p>
+<ul><li>Verificar que las solicitudes se construyeron correctamente.</li><li>Verificar que las respuestas contienen los datos esperados y cómo están estructurados.</li></ul>
+<p>Hay varias formas de probar una API. Una es usar plataformas llamadas clientes de API (API clients). En este tutorial usaremos Postman, uno de los clientes de API más populares.</p>
+<h3>Accediendo a Postman</h3>
+<p>Postman está disponible mediante instalación local y versión web. En este tutorial usaremos la versión web, pero puedes hacer las mismas operaciones con la instalación local.</p>
+<ul><li><b>Instalación local:</b> entra al sitio de Postman, descarga la aplicación e instálala en tu sistema.</li><li><b>Versión web:</b> usa Postman en tu navegador. Requiere una cuenta de Postman. Crear una cuenta es gratis y ofrece algunas facilidades adicionales, como sincronizar entre dispositivos tus configuraciones y preferencias de uso frecuente.</li></ul>
+<h3>Haciendo solicitudes a una API sin parámetros</h3>
+<p>Para la primera prueba práctica usaremos una API que devuelve frases de Ron Swanson, uno de los personajes de la serie de TV “Parks and Recreation”. La Ron Swanson Quote API es gratuita y está disponible para que cualquiera envíe solicitudes.</p>
+<p>Es una API simple porque no requiere ninguna información especial para la solicitud. No necesitas hacer ningún tipo de autenticación ni enviar datos en el Header o en el Body. Solo haces una solicitud a la URL de la API y devuelve los datos pedidos, en este caso, una frase de Ron Swanson.</p>
+<p><b>Pasos para hacer la solicitud:</b></p>
+<ol>
+<li>Accede a Postman en la web o en tu instalación local.</li>
+<li>En el menú lateral izquierdo, ve a la sección Collections y haz clic en el ícono + para agregar una nueva colección. Las colecciones de Postman son una forma de organizar las definiciones de APIs. Es común que los Tech Writers lidien con distintas APIs a diario, y las colecciones permiten agrupar las configuraciones de solicitudes de esas APIs, lo que facilita las pruebas y la operación con cada una.</li>
+<li>Cambia el nombre de la colección a “Ron Quotes” para identificarla más fácilmente. Luego haz clic en Add a request para incluir una nueva solicitud en esa colección.</li>
+<li>Cambia el nombre de la solicitud a “Fetch a random quote” (obtener una frase aleatoria). Observa que el nombre describe exactamente lo que hace la solicitud: busca al azar una frase del personaje en una base de datos con una extensa lista de frases. Es una buena práctica que los nombres de las solicitudes usen verbos para indicar una acción.</li>
+<li>Deja seleccionado el método GET. Podrías elegir cualquier otro método, pero esta API solo acepta GET, ya que solo permite obtener un recurso de la API.</li>
+<li>Escribe la URL de la solicitud justo al lado del método: <code>https://ron-swanson-quotes.herokuapp.com/v2/quotes</code></li>
+<li>Haz clic en Send y listo. En el área inferior puedes ver la respuesta, donde aparece una frase aleatoria de Ron. Haz clic en Send otra vez y verás que recibes una frase nueva cada vez.</li>
+</ol>
+<div class="note">⚠️ Algunas APIs pueden establecer un límite de solicitudes. Cada solicitud consume recursos de la API, por lo que es normal que algunas empresas permitan solo un número máximo de solicitudes y, al alcanzar el límite, empiecen a cobrar por cada solicitud realizada. ¡Pero no te preocupes! No es el caso de la API de frases de Ron Swanson.</div>
+<h3>Haciendo solicitudes a una API con parámetros</h3>
+<p>Para la segunda prueba práctica usaremos la Sunset and Sunrise Times API, que entrega los horarios de amanecer y atardecer en un lugar determinado. Es una API gratuita, propiedad del sitio Sunrise-Sunset.org, y está disponible para que cualquiera envíe solicitudes.</p>
+<p>Esta API exige que indiques algunos parámetros en la solicitud, para que el servicio sepa para qué lugar quieres consultar los horarios solares. La consulta se hace con la latitud y la longitud informadas en la solicitud. Estos parámetros son obligatorios, pero la API acepta algunos parámetros adicionales opcionales.</p>
+<p><b>Pasos para hacer la solicitud:</b></p>
+<ol>
+<li>Accede a Postman en la web o en tu instalación local.</li>
+<li>En el menú lateral, ve a la sección Collections y haz clic en el ícono para agregar una nueva colección.</li>
+<li>Cambia el nombre de la colección a “Solar Time”. Luego haz clic en Add a request para incluir una nueva solicitud en esa colección.</li>
+<li>Cambia el nombre de la solicitud a “Fetch solar time from a location” (obtener el horario solar de un lugar).</li>
+<li>Deja seleccionado el método GET. Esta API solo acepta GET, ya que solo permite obtener un recurso.</li>
+<li>Escribe la URL de la solicitud junto al método: <code>https://api.sunrise-sunset.org/json</code></li>
+<li>Haz clic en la pestaña Params y completa las columnas Key, Value y Description:<br>Parámetro 1: Key = <code>lat</code>, Value = <code>36.7201600</code>, Description = Latitud.<br>Parámetro 2: Key = <code>lng</code>, Value = <code>4.4203400</code>, Description = Longitud.</li>
+<li>Haz clic en Send y listo. En el área inferior puedes ver la respuesta, donde aparece la información de horarios solares para las coordenadas indicadas en los parámetros.</li>
+</ol>
+<p>La prueba anterior no especifica para qué fecha se devuelven los horarios solares. El comportamiento predeterminado de la API es considerar la fecha actual si no indicas una fecha. Hagamos una nueva prueba con una fecha como parámetro:</p>
+<ol>
+<li>Accede a la solicitud “Fetch solar time from a location” que creaste en los pasos anteriores.</li>
+<li>Debajo del parámetro de longitud, agrega un nuevo parámetro: Key = <code>date</code>, Value = <code>tomorrow</code>, Description = Fecha.</li>
+<li>Haz clic en Send. En el área inferior puedes ver la respuesta con la información de horarios solares para las coordenadas y la fecha indicadas.</li>
+</ol>
+<p>Prueba hacer nuevas consultas cambiando las coordenadas y la fecha. Puedes consultar los horarios solares de cualquier lugar y de cualquier fecha que quieras.</p>
+<div class="note">💡 Para ver todas las opciones de parámetros que puedes usar, consulta la documentación oficial de la Sunset and Sunrise Times API. ¡Observa cómo incluso una API simple como esta necesita documentación!</div>
+</div></details>
+<details><summary>Herramientas para documentar APIs</summary><div class="body">
+<p>Este tema enumera algunas herramientas conocidas que se usan para documentar APIs. Ten en cuenta que esta lista no es definitiva ni limitante.</p>
+<h3>Documentar APIs con un framework</h3>
+<p>Los frameworks de documentación de APIs facilitan la generación de contenido al trabajar con archivos que siguen el estándar de la especificación OpenAPI (OAS). Cuando se desarrolla una API, se puede generar el archivo OAS a partir del código fuente, con toda la documentación de referencia de esa API. Luego, los frameworks permiten importar el archivo de especificación y generar una salida con la documentación formateada y organizada. Hay frameworks gratuitos y de pago, y muchos permiten personalizar la apariencia de la documentación generada.</p>
+<p>Estos son algunos frameworks conocidos para generar documentación de APIs:</p>
+<ul><li><a href="https://www.gatsbyjs.com/" target="_blank" rel="noopener">Gatsby</a></li><li><a href="https://jekyllrb.com/" target="_blank" rel="noopener">Jekyll</a></li><li><a href="https://www.postman.com/" target="_blank" rel="noopener">Postman</a></li><li><a href="https://redocly.com/" target="_blank" rel="noopener">Redocly</a></li><li><a href="https://stoplight.io/" target="_blank" rel="noopener">Stoplight</a></li><li><a href="https://swagger.io/" target="_blank" rel="noopener">SwaggerHub</a></li><li><a href="https://docusaurus.io/" target="_blank" rel="noopener">Docusaurus</a></li><li><a href="https://mintlify.com/" target="_blank" rel="noopener">Mintlify</a></li><li><a href="https://readme.com/" target="_blank" rel="noopener">ReadMe</a></li></ul>
+<h3>Documentar APIs en Markdown</h3>
+<p>Markdown es un lenguaje muy usado para crear documentación de APIs y de software en general, porque es flexible y muy compatible con la metodología docs-as-code. Algunas de sus ventajas son:</p>
+<ul><li>La popularidad del lenguaje en el desarrollo de software.</li><li>Es fácil integrar la documentación escrita en Markdown con contenido en otros formatos, como páginas HTML.</li><li>Flexibilidad para editar contenido sin las “ataduras y reglas” de un framework.</li></ul>
+<div class="note">⭐ Documentar APIs en Markdown facilita crear contenido conceptual sobre la API. En cambio, si la documentación de referencia se escribe a mano en Markdown, puede ser difícil de actualizar, automatizar y compartir. Markdown puede ser una buena alternativa para la documentación conceptual, pero puede no ser muy ágil para la documentación de referencia. Cuanto más grande es la API y más parámetros tiene, más laborioso será crear la documentación de referencia manualmente.</div>
+<p>Por eso, una buena práctica es integrar Markdown con el contenido del archivo de especificación OAS. La documentación necesita evolucionar con el producto y requiere mantenimiento constante. Los frameworks y herramientas de documentación tienen funciones que facilitan el mantenimiento y la publicación del contenido.</p>
+<h3>Herramientas para editar en Markdown</h3>
+<p>Markdown puede escribirse en cualquier editor de texto convencional, pero hay herramientas que permiten ver el resultado final mientras escribes:</p>
+<ul><li><a href="https://dillinger.io/" target="_blank" rel="noopener">Markdown Online Editor (Dillinger.io)</a></li><li><a href="https://www.techscriptor.com/" target="_blank" rel="noopener">Techscriptor</a></li><li><a href="https://code.visualstudio.com/" target="_blank" rel="noopener">Visual Studio Code</a> (cuando se usa junto con extensiones)</li></ul>
+</div></details>
+<details><summary>Buenas prácticas</summary><div class="body">
+<p>📄 Es hora de entender qué compone realmente una buena documentación de APIs.</p>
+<h3>Principales tipos de documentación de APIs</h3>
+<ul><li><b>Conceptual / Overview:</b> visión general del producto o página de overview. Introducción al tema que aclara cómo funciona.</li><li><b>Guías y casos de uso:</b> una página de Quick Start Guide con los pasos para usar la API.</li><li><b>API Reference:</b> un diccionario de la API para que los desarrolladores sepan exactamente qué hacer con ella, con sus llamadas, parámetros, etc.</li><li><b>OpenAPI:</b> una especificación estándar usada para describir APIs REST, que permite que tanto personas como máquinas descubran las capacidades de una API.</li></ul>
+<h3>Secciones clave en la documentación de una API</h3>
+<p>Los elementos siguientes pueden formar una base y deben elaborarse con foco en el segmento y en el consumidor:</p>
+<ul>
+<li><b>Descripción detallada y beneficio de la API.</b></li>
+<li><b>Autenticación y autorización:</b> información sobre los esquemas de autenticación necesarios para empezar a consumir la API. La mayoría de las APIs los tienen, y los consumidores deben autenticarse antes de acceder. Asegúrate de que esta sección esté bien documentada y ayude a los usuarios a autenticarse con éxito.</li>
+<li><b>URL base.</b></li>
+<li><b>Path / Endpoints:</b> sigue un patrón para los nombres de los endpoints (por ejemplo, siempre un verbo, siempre en inglés o en portugués).</li>
+<li><b>Header:</b> qué campos son obligatorios. Presentar los campos requeridos en formato de tabla facilita su lectura.</li>
+<li><b>Ejemplos de solicitud y respuesta:</b> documenta todas las llamadas que la API puede ofrecer, incluido el contexto de parámetros y respuestas. Las respuestas son la guía de los consumidores: indican si van por buen camino u ofrecen orientación con mensajes de error para ayudarlos a lograrlo. Los usuarios de la API deben saber exactamente qué esperar de una llamada exitosa. Describe el cuerpo completo de la respuesta de ejemplo en todos los formatos admitidos, pensando no solo en el formato (XML o JSON), sino también en los encabezados HTTP, códigos de error y mensajes. Ofrece ejemplos para cada objeto que devuelve la API, así como ejemplos de parámetros que los usuarios pueden agregar a una llamada exitosa.</li>
+<li><b>Mensajes de error:</b> informan a los consumidores cuando están integrando de forma incorrecta. Explica tus patrones de error y ofrece soluciones para superarlos.</li>
+<li><b>Prueba práctica (“Try it out”):</b> ofrece un botón Try it out para que el consumidor pueda probar la API en tiempo real en la documentación OpenAPI.</li>
+<li><b>Versionado.</b></li>
+<li><b>Registro de cambios (change log):</b> detalla las actualizaciones y versiones de tus APIs y cómo pueden afectar a los clientes. Esto les ayuda a conocer la estabilidad de la API y a verificar si deben hacer algún cambio para una llamada eficaz.</li>
+</ul>
+<h3>Por qué la documentación de APIs es tan importante</h3>
+<p>La documentación de APIs puede considerarse una parte menor del desarrollo de una API. Mientras gran parte del ciclo de vida de la API se dedica al diseño, desarrollo, pruebas y gestión, solo cerca del 6 % de todo el trabajo se dedica a la documentación. Aun así, la documentación no es un trabajo menor. Está directamente relacionada con el consumo de una API y con la velocidad de adopción por parte de quienes quieren consumirla. Por eso, los desarrolladores creen que el tiempo dedicado a construirla y mantenerla debería ser mayor.</p>
+<p>El informe anual State of the API de Postman señala siempre la misma brecha. En la edición de 2023, la falta de documentación fue el mayor obstáculo para consumir APIs, citado por el 52 % de los encuestados, seguido de la dificultad para descubrir APIs (32 %) y la falta de tiempo. En 2024, el 58 % de los desarrolladores dijo depender de documentación interna, pero el 39 % afirmó que la documentación inconsistente era el mayor obstáculo para la colaboración.</p>
+<p>Además, la documentación ya no la leen solo personas: los asistentes y agentes de IA también consumen la documentación de APIs, lo que hace aún más valiosa una documentación precisa, bien estructurada y legible por máquinas (como un archivo OpenAPI actualizado). La buena documentación de APIs es una disciplina que hace falta y que debe fomentarse. Pero ¿por qué documentar es un desafío?</p>
+<h3>Desafíos de la documentación</h3>
+<p>Como otros productos, las APIs cambian rápido. En promedio, los equipos de desarrollo hacen lanzamientos mensuales relacionados con APIs. Mantener y actualizar los documentos para el equipo de desarrollo y para los usuarios puede ser difícil, especialmente sin una herramienta adecuada.</p>
+<h3>Cómo mejorar la documentación de APIs</h3>
+<p>La buena documentación de APIs es precisa, educativa y fomenta el uso. Es relevante y útil tanto para quienes no conocen en absoluto tus APIs como para quienes ya las usan. Estos son 8 puntos:</p>
+<ol>
+<li><b>Ten Technical Writers.</b> Ya sea que desarrolles un framework de documentación interno o uses un proveedor o framework de código abierto, necesitas a alguien a cargo de la documentación. Asegúrate de que los Technical Writers apoyen al equipo de desarrollo. No hay nada peor que un texto que confunde más de lo que aclara, con errores gramaticales y sin una arquitectura de información amigable.</li>
+<li><b>Ofrece un punto de partida.</b> Ten una sección “Start here” con información general básica sobre la estructura y otras orientaciones (como la autenticación) para quienes se adentrarán en tu documentación.</li>
+<li><b>Ten una estructura comprensible.</b> Crea una estructura de documentación lógica que los usuarios entiendan a primera vista, sin mucha ayuda. Mantiene la documentación cohesiva y uniforme y facilita la consistencia a medida que la documentación crece con nuevas funciones. Este trabajo empieza ya en el desarrollo, que debe considerar cómo se verá el código al documentarse. Muchos problemas de documentación vienen de problemas en el diseño y la redacción de la API.</li>
+<li><b>Incluye buenos ejemplos comunes.</b> La buena documentación es más que una referencia. Está llena de ejemplos reales y casos de uso. Quien accede a tu documentación ya tiene un objetivo en mente, así que facilítale el camino: mapea los objetivos clave y explóralos con ejemplos. Muestra escenarios de lo que se puede hacer con la API y ejemplos de solicitudes y respuestas para que los usuarios entiendan el endpoint y diagnostiquen problemas más rápido.</li>
+<li><b>Ofrece tutoriales, FAQs y casos de estudio.</b> La documentación es una plataforma de aprendizaje sobre tu API. Ofrece material para que los desarrolladores vean todo lo que pueden hacer con ella. Todo lo que facilite el aprendizaje es valioso, desde el conocimiento inicial y el onboarding hasta la inspiración para nuevos usos.</li>
+<li><b>Pide feedback a los usuarios.</b> Es importante seguir métricas de las APIs, como el número de tickets y el volumen de datos transferidos, pero para saber si la documentación es eficaz, nada como escuchar a los usuarios. La buena documentación de APIs tiene canales de comunicación abiertos para recibir feedback constante. Puede ser tan simple como la pregunta “¿Fue útil esta información?” en la página, o un esfuerzo mayor, como encuestas. Con lo primero sabrás si falta algo; con lo segundo, podrás saber qué falta.</li>
+<li><b>Estandariza el diseño de las APIs.</b> La especificación OpenAPI es el formato estándar de descripción de APIs REST, usado por muchos profesionales. Está pensada para ser fácil de leer y entender, tanto para humanos como para máquinas.</li>
+<li><b>Mantén las actualizaciones.</b> ¿Qué mensaje transmite la documentación desactualizada a los usuarios? Es uno de los problemas que más lleva a los desarrolladores a no usar APIs. Sabemos que no es fácil mantener la documentación al día: abundan las justificaciones, como la falta de tiempo, la velocidad de entrega y la falta de herramientas. La documentación debe ser parte del proceso, incluida la información nueva y la revisión de lo ya publicado. El Technical Writer no tiene que esperar a que el equipo de desarrollo termine su trabajo para empezar a documentar, y quizá sea el momento de apoyarse en herramientas que aceleren el trabajo.</li>
+</ol>
+<p>La documentación de la API es el punto que conecta el desarrollo con los usuarios de la API. No subestimes el tiempo para crear y revisar este material.</p>
+</div></details>
+<details><summary>Experiencia del desarrollador (Developer Experience)</summary><div class="body">
+<h3>¿Qué es la Developer Experience?</h3>
+<p>Es un conjunto de estrategias adoptadas durante la creación de un producto o solución técnica.</p>
+<h3>¿Para qué sirve?</h3>
+<ul><li>Garantizar la mejor experiencia para el desarrollador.</li><li>Facilitar la adopción del uso de la API y mejorar la calidad del código.</li><li>Reducir la curva de aprendizaje del desarrollador.</li></ul>
+<h3>El recorrido de la API</h3>
+<ol>
+<li><b>¿Por qué debería usarla?</b> Beneficios y funciones que ofrece la API.</li>
+<li><b>¿Cómo me registro?</b> Autenticación y autorización (por ejemplo, una API Key que se informa en el Header, un Access Token, etc.).</li>
+<li><b>¿Por dónde empiezo?</b> Quick Starts y primeros pasos de la API (guías de usuario y página de Overview).</li>
+<li><b>¿Cómo puedo probarla?</b> Áreas de prueba, como “Try it out”.</li>
+</ol>
+</div></details>
+<details><summary>El rol del Technical Writer en la documentación de APIs</summary><div class="body">
+<h3>El Technical Writer en el proceso de documentación de APIs</h3>
+<p>Para ello, hay algunos pasos que seguir, como:</p>
+<ul>
+<li><b>Diseñar el alcance del trabajo:</b> alinear la rutina de trabajo del equipo de desarrollo y definir en qué momento entra el TW a documentar. Ejemplo: el TW se encarga de recibir los archivos OpenAPI de los desarrolladores para publicar la documentación.</li>
+<li><b>Definir la herramienta de documentación:</b> la elección depende del presupuesto del área, de los recursos necesarios que ofrece la plataforma y de si la herramienta se enfocará solo en API Reference o también debe incluir funciones para documentación escrita, como guías.</li>
+<li><b>Participación del TW en las ceremonias:</b> plannings, dailies, etc.</li>
+<li><b>Desarrollar una Guía de Estilo (Style Guide):</b> es muy importante porque, además de estandarizar, permite que las personas hagan su trabajo de la mejor manera posible, manteniendo al cliente como foco, ya que le será más fácil entender el contenido.</li>
+</ul>
+</div></details>
+</div></div>
+<footer>© Ana Furlanes · Brasil</footer>
+
+<script>
+var T={
+en:{n1:"Expertise",n2:"Samples",n3:"FAQ",n4:"Recommendations",n5:"Contact",n6:"Blog",
+role:"Technical Writer & AI Knowledge Curator | API Documentation, Docs-as-Code & Scalable Knowledge Systems",h1:"Documentation that makes complex software simple.",
+lead:"5+ years transforming complex B2B/SaaS platforms, REST/SOAP APIs, and AI-driven workflows into clear, developer-friendly documentation. Based in Brazil (UTC-3), available for global remote roles.",
+b1:"View samples",b2:"Get in touch",b3:"Résumé",open:"Available for global remote roles",
+s1:"Core areas of expertise",
+e1t:"API & developer documentation",e1d:"REST/SOAP APIs, OpenAPI/Swagger, Postman and code samples.",
+e2t:"AI knowledge operations & governance",e2d:"Content curation for RAG/LLMs, style guides and quality control for AI-assisted workflows.",
+e3t:"Docs-as-code & CI/CD",e3d:"Git, Markdown, MDX, HTML, VS Code, Azure DevOps, GitHub Actions and GitLab CI/CD.",
+e4t:"Information architecture & releases",e4d:"Knowledge base restructuring (Confluence, MadCap Flare) and Agile release notes.",
+s2:"Samples",p1t:"API Documentation Guide",p2t:"Exercise of the API Documentation course on GitHub",sm:"See more",bk:"← Back to portfolio",gn:"This guide is written in English.",hh:"How I can help",ri:"I’ve had the opportunity to work with talented professionals throughout my journey. Here are a few kind words they shared about working with me.",fi:"Here are some basic but essential questions in this FAQ that I prepared exclusively for you who are viewing my site. Let’s check it out?",
+s3:"FAQ",q1:"What kinds of technical documents have you worked on?",
+a1:"Throughout my experience as a Technical Writer, I have worked with different types of technical and developer-focused documentation, including:",d1:"User Manuals and Guides: documentation designed to help end users understand product features, workflows, and usability.",d2:"Installation and Configuration Guides: step-by-step instructions for installation, setup, prerequisites, and post-installation configuration processes.",d3:"API Documentation: REST and SOAP API documentation, including endpoint references, request and response examples, authentication flows, and developer-focused integration guidance using Swagger/OpenAPI and Postman.",d4:"Release Notes: documentation of new features, product updates, improvements, bug fixes, and release communication processes.",d5:"Knowledge Base Articles: self-service documentation and support content designed to improve user autonomy and reduce support friction.",d6:"Developer Documentation: technical content created to support developers, integrations, and fast-changing product environments.",
+q2:"What skills are essential for a technical writer?",
+a2:"Based on my experience working with technical and API documentation, I believe some of the most important skills for a technical writer are:",k1:"Technical and product understanding",k2:"Strong written communication",k3:"Organization and attention to detail",k4:"Research and analytical skills",k5:"Cross-functional collaboration",k6:"Ability to simplify complex information",k7:"Adaptability in fast-changing environments",
+q3:"How did you get started in technical writing?",
+a3:"I discovered technical writing while searching for a new professional direction during a career transition. Before entering the field, I built my experience in administrative and customer-focused roles, where communication, organization, and problem-solving became essential parts of my daily work.",a3b:"My background also includes communication studies and an internship in public-sector communication, experiences that helped strengthen my writing and content organization skills.",a3c:"In 2021, I joined my current company as a Technical Writer and began specializing in API documentation, developer documentation, and documentation processes for SaaS products. Since then, I have continued expanding my experience in documentation governance, AI-assisted documentation workflows, and cross-functional collaboration with engineering and product teams.",
+s4:"Recommendations",
+r1:"“I want to thank you for partnering in 2023! In a year full of challenges and with numerous changes, you were always willing to help, sharing knowledge, tips and always seeking to promote the growth of our DOCUMENTATION Squad. I also want to praise your role as Squad Leader of our team: thank you for the ideas, dynamics and mediations proposed. You are an amazing professional and person and I hope to continue counting on your partnership for a long time! And of course, I will also be here to continue exchanging experiences about our documentation.”",
+r2:"“I want to congratulate you for your performance in this shift at the end of 2023. We had never worked on a demand together, and I can say that I was amazed at how quickly you helped me solve one of the tasks we had in the HCM backlog (XT) queue. I know that our shift, in general, was very difficult. So thank you for taking the time to solve this demand. That’s the kind of partnership we need! Thank you very much and always count on me.”",
+s6:"Blog",bt:"Writing documentation for humans and for LLMs",bs:"Five principles for documentation that works for readers and for retrieval systems (RAG).",rd:"Read the post",bi:"More and more documentation is read by people and by AI assistants that retrieve small pieces of it. These principles help with both.",bl1:"One topic per page. Retrieved chunks should make sense on their own, so each heading needs enough context.",bl2:"Say the context out loud. Name the product, version and audience in the text instead of relying on menus and navigation.",bl3:"Use one term per concept. Consistent terminology, backed by a style guide, reduces confusion for readers and models alike.",bl4:"Show complete examples. A full request and response beats a description of one.",bl5:"Keep humans in the loop. AI-assisted drafts still need review, ownership and a clear quality process.",more:"More posts on Medium →",s5:"Get in touch",ct:"Feel free to contact me for documentation projects, collaboration opportunities or professional connections.",form:"Send a question"},
+es:{n1:"Experiencia",n2:"Muestras",n3:"Preguntas",n4:"Recomendaciones",n5:"Contacto",n6:"Blog",
+role:"Technical Writer & AI Knowledge Curator | Documentación de APIs, Docs-as-Code y sistemas de conocimiento escalables",h1:"Documentación que hace simple el software complejo.",
+lead:"Más de 5 años transformando plataformas B2B/SaaS complejas, APIs REST/SOAP y flujos con IA en documentación clara y pensada para desarrolladores. Desde Brasil (UTC-3), disponible para roles remotos globales.",
+b1:"Ver muestras",b2:"Contacto",b3:"Currículum",open:"Disponible para trabajo remoto global",
+s1:"Áreas principales de experiencia",
+e1t:"Documentación de APIs y para desarrolladores",e1d:"APIs REST/SOAP, OpenAPI/Swagger, Postman y ejemplos de código.",
+e2t:"Operaciones y gobernanza de conocimiento con IA",e2d:"Curaduría de contenido para RAG/LLMs, guías de estilo y control de calidad en flujos asistidos por IA.",
+e3t:"Docs-as-code y CI/CD",e3d:"Git, Markdown, MDX, HTML, VS Code, Azure DevOps, GitHub Actions y GitLab CI/CD.",
+e4t:"Arquitectura de información y releases",e4d:"Reestructuración de bases de conocimiento (Confluence, MadCap Flare) y release notes ágiles.",
+s2:"Muestras",p1t:"Guía de documentación de APIs",p2t:"Ejercicio del curso de documentación de APIs en GitHub",sm:"Ver más",bk:"← Volver al portafolio",gn:"Esta guía está disponible en español.",hh:"Cómo puedo ayudar",ri:"He tenido la oportunidad de trabajar con profesionales talentosos a lo largo de mi trayectoria. Aquí hay algunas palabras amables que compartieron sobre trabajar conmigo.",fi:"Estas son algunas preguntas básicas pero esenciales que preparé exclusivamente para ti que estás viendo mi sitio. ¿Vamos a verlas?",
+s3:"Preguntas frecuentes",q1:"¿Con qué tipos de documentos técnicos has trabajado?",
+a1:"A lo largo de mi experiencia como Technical Writer, he trabajado con distintos tipos de documentación técnica y orientada a desarrolladores, incluyendo:",d1:"Manuales y guías de usuario: documentación pensada para ayudar a los usuarios finales a entender las funciones, los flujos de trabajo y la usabilidad del producto.",d2:"Guías de instalación y configuración: instrucciones paso a paso para instalación, puesta en marcha, requisitos previos y procesos de configuración posteriores a la instalación.",d3:"Documentación de APIs: documentación de APIs REST y SOAP, incluyendo referencias de endpoints, ejemplos de solicitud y respuesta, flujos de autenticación y guías de integración orientadas a desarrolladores con Swagger/OpenAPI y Postman.",d4:"Release notes: documentación de nuevas funciones, actualizaciones del producto, mejoras, correcciones de errores y procesos de comunicación de lanzamientos.",d5:"Artículos de base de conocimiento: documentación de autoservicio y contenido de soporte pensado para aumentar la autonomía del usuario y reducir fricciones de soporte.",d6:"Documentación para desarrolladores: contenido técnico creado para apoyar a desarrolladores, integraciones y entornos de producto que cambian rápido.",
+q2:"¿Qué habilidades son esenciales para un technical writer?",
+a2:"Según mi experiencia con documentación técnica y de APIs, creo que algunas de las habilidades más importantes para un technical writer son:",k1:"Comprensión técnica y del producto",k2:"Buena comunicación escrita",k3:"Organización y atención al detalle",k4:"Capacidad de investigación y análisis",k5:"Colaboración entre áreas",k6:"Capacidad de simplificar información compleja",k7:"Adaptabilidad en entornos que cambian rápido",
+q3:"¿Cómo empezaste en la escritura técnica?",
+a3:"Descubrí la escritura técnica mientras buscaba una nueva dirección profesional durante un cambio de carrera. Antes de entrar en el área, construí mi experiencia en funciones administrativas y de atención al cliente, donde la comunicación, la organización y la resolución de problemas se volvieron parte esencial de mi día a día.",a3b:"Mi formación también incluye estudios de comunicación y una pasantía en comunicación del sector público, experiencias que fortalecieron mis habilidades de escritura y organización de contenido.",a3c:"En 2021 entré a mi empresa actual como Technical Writer y empecé a especializarme en documentación de APIs, documentación para desarrolladores y procesos de documentación para productos SaaS. Desde entonces he seguido ampliando mi experiencia en gobernanza documental, flujos de documentación asistidos por IA y colaboración entre áreas con los equipos de ingeniería y producto.",
+s4:"Recomendaciones",
+r1:"“¡Quiero agradecerte por la alianza en 2023! En un año lleno de desafíos y con numerosos cambios, siempre estuviste dispuesta a ayudar, compartiendo conocimiento y consejos y buscando siempre promover el crecimiento de nuestro squad de DOCUMENTACIÓN. También quiero elogiar tu papel como Squad Leader de nuestro equipo: gracias por las ideas, dinámicas y mediaciones propuestas. ¡Eres una profesional y una persona increíble, y espero seguir contando con tu alianza por mucho tiempo! Y, por supuesto, aquí estaré también para seguir intercambiando experiencias sobre nuestra documentación.”",
+r2:"“Quiero felicitarte por tu desempeño en este turno a finales de 2023. Nunca habíamos trabajado juntos en una demanda, y puedo decir que me sorprendió lo rápido que me ayudaste a resolver una de las tareas que teníamos en la cola del backlog de HCM (XT). Sé que nuestro turno, en general, fue muy difícil. Así que gracias por tomarte el tiempo de resolver esta demanda. ¡Esa es la clase de alianza que necesitamos! Muchas gracias y cuenta siempre conmigo.”",
+s6:"Blog",bt:"Escribir documentación para personas y para LLMs",bs:"Cinco principios para una documentación que funcione para lectores y para sistemas de recuperación (RAG).",rd:"Leer el artículo",bi:"Cada vez más documentación es leída por personas y por asistentes de IA que recuperan pequeños fragmentos. Estos principios ayudan en ambos casos.",bl1:"Un tema por página. Los fragmentos recuperados deben tener sentido por sí solos, así que cada encabezado necesita contexto suficiente.",bl2:"Di el contexto en voz alta. Nombra el producto, la versión y la audiencia en el texto, en lugar de depender de menús y navegación.",bl3:"Un término por concepto. La terminología consistente, respaldada por una guía de estilo, reduce la confusión de lectores y modelos.",bl4:"Muestra ejemplos completos. Una solicitud y respuesta completas valen más que describirlas.",bl5:"Mantén a las personas en el proceso. Los borradores asistidos por IA aún necesitan revisión, responsables y un proceso de calidad claro.",more:"Más artículos en Medium →",s5:"Contacto",ct:"Escríbeme para proyectos de documentación, colaboraciones o contactos profesionales.",form:"Enviar una pregunta"},
+pt:{n1:"Expertise",n2:"Amostras",n3:"FAQ",n4:"Recomendações",n5:"Contato",n6:"Blog",
+role:"Technical Writer & AI Knowledge Curator | Documentação de APIs, Docs-as-Code e sistemas de conhecimento escaláveis",h1:"Documentação que torna software complexo simples.",
+lead:"Mais de 5 anos transformando plataformas B2B/SaaS complexas, APIs REST/SOAP e fluxos com IA em documentação clara e pensada para desenvolvedores. Baseada no Brasil (UTC-3), disponível para vagas remotas globais.",
+b1:"Ver amostras",b2:"Fale comigo",b3:"Currículo",open:"Disponível para vagas remotas globais",
+s1:"Principais áreas de atuação",
+e1t:"Documentação de APIs e para desenvolvedores",e1d:"APIs REST/SOAP, OpenAPI/Swagger, Postman e exemplos de código.",
+e2t:"Operações e governança de conhecimento com IA",e2d:"Curadoria de conteúdo para RAG/LLMs, guias de estilo e controle de qualidade em fluxos assistidos por IA.",
+e3t:"Docs-as-code e CI/CD",e3d:"Git, Markdown, MDX, HTML, VS Code, Azure DevOps, GitHub Actions e GitLab CI/CD.",
+e4t:"Arquitetura da informação e releases",e4d:"Reestruturação de bases de conhecimento (Confluence, MadCap Flare) e release notes ágeis.",
+s2:"Amostras",p1t:"Guia de documentação de APIs",p2t:"Exercício do curso de documentação de APIs no GitHub",sm:"Ver mais",bk:"← Voltar ao portfólio",gn:"Este guia está escrito em inglês.",hh:"Como posso ajudar",ri:"Tive a oportunidade de trabalhar com profissionais talentosos ao longo da minha jornada. Aqui estão algumas palavras gentis que eles compartilharam sobre trabalhar comigo.",fi:"Aqui estão algumas perguntas básicas, mas essenciais, que preparei exclusivamente para você que está visitando meu site. Vamos conferir?",
+s3:"Perguntas frequentes",q1:"Com que tipos de documentos técnicos você já trabalhou?",
+a1:"Ao longo da minha experiência como Technical Writer, trabalhei com diferentes tipos de documentação técnica e voltada a desenvolvedores, incluindo:",d1:"Manuais e guias de usuário: documentação criada para ajudar usuários finais a entender os recursos, os fluxos de trabalho e a usabilidade do produto.",d2:"Guias de instalação e configuração: instruções passo a passo para instalação, setup, pré-requisitos e processos de configuração pós-instalação.",d3:"Documentação de APIs: documentação de APIs REST e SOAP, incluindo referências de endpoints, exemplos de requisição e resposta, fluxos de autenticação e orientações de integração voltadas a desenvolvedores, usando Swagger/OpenAPI e Postman.",d4:"Release notes: documentação de novos recursos, atualizações do produto, melhorias, correções de bugs e processos de comunicação de releases.",d5:"Artigos de base de conhecimento: documentação de autoatendimento e conteúdo de suporte criados para aumentar a autonomia do usuário e reduzir atritos no suporte.",d6:"Documentação para desenvolvedores: conteúdo técnico criado para apoiar desenvolvedores, integrações e ambientes de produto que mudam rápido.",
+q2:"Quais habilidades são essenciais para uma technical writer?",
+a2:"Com base na minha experiência com documentação técnica e de APIs, acredito que algumas das habilidades mais importantes para uma technical writer são:",k1:"Entendimento técnico e do produto",k2:"Boa comunicação escrita",k3:"Organização e atenção a detalhes",k4:"Capacidade de pesquisa e análise",k5:"Colaboração entre áreas",k6:"Capacidade de simplificar informações complexas",k7:"Adaptabilidade em ambientes que mudam rápido",
+q3:"Como você começou na escrita técnica?",
+a3:"Descobri a escrita técnica enquanto buscava um novo rumo profissional durante uma transição de carreira. Antes de entrar na área, construí minha experiência em funções administrativas e de atendimento ao cliente, onde comunicação, organização e resolução de problemas se tornaram parte essencial do meu dia a dia.",a3b:"Minha formação também inclui estudos de comunicação e um estágio em comunicação no setor público, experiências que fortaleceram minhas habilidades de escrita e organização de conteúdo.",a3c:"Em 2021, entrei na minha empresa atual como Technical Writer e comecei a me especializar em documentação de APIs, documentação para desenvolvedores e processos de documentação para produtos SaaS. Desde então, continuo ampliando minha experiência em governança documental, fluxos de documentação assistidos por IA e colaboração multidisciplinar com times de engenharia e produto.",
+s4:"Recomendações",
+r1:"“Quero agradecer pela parceria em 2023! Em um ano cheio de desafios e com inúmeras mudanças, você sempre esteve disposta a ajudar, compartilhando conhecimento, dicas e buscando sempre promover o crescimento do nosso Squad de DOCUMENTAÇÃO. Também quero elogiar seu papel como Squad Leader do nosso time: obrigada pelas ideias, dinâmicas e mediações propostas. Você é uma profissional e pessoa incrível e espero continuar contando com a sua parceria por muito tempo! E claro, também estarei aqui para continuar trocando experiências sobre a nossa documentação.”",
+r2:"“Quero parabenizar você pelo seu desempenho neste plantão no final de 2023. Nunca tínhamos trabalhado juntos em uma demanda, e posso dizer que fiquei impressionado com a rapidez com que você me ajudou a resolver uma das tarefas que tínhamos na fila do backlog de HCM (XT). Sei que nosso plantão, em geral, foi muito difícil. Então obrigado por dedicar seu tempo a resolver essa demanda. Esse é o tipo de parceria de que precisamos! Muito obrigado e conte sempre comigo.”",
+s6:"Blog",bt:"Escrevendo documentação para pessoas e para LLMs",bs:"Cinco princípios para uma documentação que funcione para leitores e para sistemas de recuperação (RAG).",rd:"Ler o post",bi:"Cada vez mais documentação é lida por pessoas e por assistentes de IA que recuperam pequenos trechos dela. Estes princípios ajudam nos dois casos.",bl1:"Um tema por página. Os trechos recuperados precisam fazer sentido sozinhos, então cada título precisa de contexto suficiente.",bl2:"Diga o contexto em voz alta. Cite o produto, a versão e o público no texto, em vez de depender de menus e navegação.",bl3:"Um termo por conceito. Terminologia consistente, apoiada por um guia de estilo, reduz a confusão de leitores e modelos.",bl4:"Mostre exemplos completos. Uma requisição e resposta completas valem mais do que descrevê-las.",bl5:"Mantenha pessoas no processo. Rascunhos assistidos por IA ainda precisam de revisão, responsáveis e um processo de qualidade claro.",more:"Mais posts no Medium →",s5:"Fale comigo",ct:"Entre em contato para projetos de documentação, parcerias ou conexões profissionais.",form:"Enviar uma pergunta"}};
+var R=document.documentElement,LS=null;
+try{LS=window.localStorage}catch(e){}
+function get(k){try{return LS&&LS.getItem(k)}catch(e){return null}}
+function put(k,v){try{LS&&LS.setItem(k,v)}catch(e){}}
+var CAT={en:"https://github.com/ana-furlanes/thecatAPIdoc/blob/master/The%20Cat%20API%20Doc/en-the-cat-api-doc/en-the-cat-api-doc.md",es:"https://github.com/ana-furlanes/thecatAPIdoc/blob/master/The%20Cat%20API%20Doc/es-the-cat-api-doc/es-the-cat-api-doc.md",pt:"https://github.com/ana-furlanes/thecatAPIdoc/blob/master/The%20Cat%20API%20Doc/pt-br-the-cat-api-doc/pt-br-the-cat-api-doc.md"};
+function setLang(l){
+if(!T[l])l="pt";
+R.lang=l==="pt"?"pt-BR":l;
+document.querySelectorAll("[data-i]").forEach(function(el){el.textContent=T[l][el.getAttribute("data-i")]});
+document.querySelectorAll("[data-l]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l)});
+var c=document.getElementById("cat");if(c)c.href=CAT[l];var ge=document.getElementById("gacc-es"),gn=document.getElementById("gacc-en");if(ge&&gn){ge.hidden=l!=="es";gn.hidden=l==="es"}put("lang",l)}
+function isDark(){var t=R.getAttribute("data-theme");return t?t==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches}
+document.querySelectorAll("[data-l]").forEach(function(b){b.onclick=function(){setLang(b.getAttribute("data-l"))}});
+document.getElementById("th").onclick=function(){var n=isDark()?"light":"dark";R.setAttribute("data-theme",n);put("theme",n)};
+var st=get("theme");if(st==="light"||st==="dark")R.setAttribute("data-theme",st);
+var sl=get("lang");
+if(!sl){var n=(navigator.language||"pt").slice(0,2);sl=T[n]?n:"pt"}
+setLang(sl);
+function route(){var g=location.hash==="#api-guide";document.getElementById("guide").hidden=!g;document.getElementById("top").hidden=g;if(g){window.scrollTo(0,0)}else{var id=location.hash.slice(1),e=id&&document.getElementById(id);if(e)e.scrollIntoView()}}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
